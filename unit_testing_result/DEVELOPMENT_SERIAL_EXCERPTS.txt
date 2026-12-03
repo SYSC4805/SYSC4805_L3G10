@@ -1,0 +1,18 @@
+Development serial excerpts supplied by the team. These are selected samples.
+
+Timed turning bench test (modelled angle, PWM 200)
+SAMPLE,2,RIGHT,800,80.00,200,SIM_TIME
+SAMPLE,2,RIGHT,900,89.90,200,SIM_TIME
+STOP,2,RIGHT,901,90.10,200,SIM_TIME
+READY,2,RIGHT,1901,90.10,200,SIM_TIME
+The team observed a near-quarter turn. Physical angle was not measured.
+
+Watchdog injection in the earlier A7 jumper build
+WDT_TEST: motors OFF; deliberate hang now; expect reset_type=2, FAULT
+BOOT reset_type=2 WDT_ms=750 (2=watchdog; remove/reinsert A7 jumper)
+L:3090/0 R:2951/0 IR:0,0 cm:30 CRUISE FAULT OK HEAD:TIMED deg:0 Vcm/s:0,0 MPWM:0,0 CTRL:WATCHDOG_RESET RESET:2 LOOPmax_us:328
+L:3085/0 R:2937/0 IR:0,0 cm:38 CRUISE STARTUP OK HEAD:TIMED deg:0 Vcm/s:0,0 MPWM:0,0 CTRL:OK RESET:2 LOOPmax_us:461
+L:3086/0 R:2942/0 IR:0,0 cm:30 APPROACH READY OK HEAD:TIMED deg:0 Vcm/s:0,0 MPWM:0,0 CTRL:OK RESET:2 LOOPmax_us:461
+L:3069/0 R:2959/0 IR:0,0 cm:30 APPROACH DRIVE OK HEAD:TIMED deg:0 Vcm/s:0,0 MPWM:110,110 CTRL:OK RESET:2 LOOPmax_us:461
+This shows reset, stopped FAULT and later rearmed motion in the jumper build.
+The final autonomous watchdog recovery and original deadline were not timed here.

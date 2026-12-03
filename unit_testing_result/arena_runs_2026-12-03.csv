@@ -1,0 +1,6 @@
+run,cubes_cleared,small_contacts,strong_contacts,exits_over_5cm,interventions,runtime_s,recoveries,resets
+1,78,2,0,0,0,290.0,1,0
+2,84,1,0,0,0,292.0,0,0
+3,86,3,1,0,0,290.5,1,0
+4,90,2,0,0,0,294.0,0,0
+5,81,0,1,0,0,292.5,1,0
