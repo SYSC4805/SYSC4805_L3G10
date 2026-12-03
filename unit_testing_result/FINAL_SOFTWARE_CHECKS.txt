@@ -1,0 +1,39 @@
+Final Arduino Due Programming Port builds, SAM core 1.6.12
+
+Autonomous_Arena_Final: Sketch uses 47212 bytes (9%) of program storage space. Maximum is 524288 bytes.
+Watchdog_Arena_Test: Sketch uses 47332 bytes (9%) of program storage space. Maximum is 524288 bytes.
+
+AJ_Tests/test_final_sensors.py
+PASS: final sensor decisions (mocked hardware)
+
+motor_tests/test_final_motion.py
+PASS: final motor and heading decisions (mocked hardware)
+
+robot_validation/software_tests/test_arena_watchdog.py
+PASS: automatic startup, preserved navigation/PWM, 30s injection boundary, one-shot flag across repeated resets, unchanged 290s deadline, expiry during reboot/recovery, completion persistence, new-run rearm, manual-stop suppression, corrupt-state stop, independent watchdog feed.
+PASS: automatic startup, preserved navigation/PWM, 30s injection boundary, one-shot flag across repeated resets, unchanged 290s deadline, expiry during reboot/recovery, completion persistence, new-run rearm, manual-stop suppression, corrupt-state stop, independent watchdog feed.
+PASS: Autonomous_Arena_Final (mocked hardware)
+PASS: Watchdog_Arena_Test (mocked hardware)
+
+robot_validation/analyze_arena_runs.py
+{
+  "runs": 5,
+  "mean_cubes": 83.8,
+  "contact_adjusted_cubes": [
+    68,
+    79,
+    61,
+    80,
+    71
+  ],
+  "mean_contact_adjusted_cubes": 71.8,
+  "mean_runtime_s": 291.8,
+  "runs_at_most_300s": 5,
+  "runs_within_290_plus_minus_1s": 2,
+  "contact_free_runs": 0,
+  "resets": 0,
+  "reported_recoveries": 3
+}
+
+The final build matches the December lab sketch after removing comments.
+Software checks use simulated inputs. See FINAL_HARDWARE_CHECKS.md for the separate team-observed hardware trial.
